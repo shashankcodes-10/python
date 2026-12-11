@@ -1,4 +1,4 @@
-
+# conditional statements
 env = input("enter the working environment : ")
 
 if env == "prod":
